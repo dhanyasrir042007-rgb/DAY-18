@@ -1,0 +1,62 @@
+public class Main{
+  public static int sumNums(int n){
+    if(n==0) return 0;
+    return n+sumNums(n-1);
+  }
+  
+    public static void main(String[] args){
+      
+      System.out.println("Sum of Natural Numbers: "+sumNums(5));
+    }
+  }
+
+
+
+
+
+
+public class Main{
+  public static int factNums(int n){
+    if(n==1) return 1;
+    return n*factNums(n-1);
+  }
+  
+    public static void main(String[] args){
+      
+      System.out.println("Sum of Natural Numbers: "+factNums(5));
+    }
+  }
+
+
+
+public class Main{
+  public static void printNums(int n){
+    if(n==0) return ;
+    System.out.print(n+" ");
+    printNums(n-1); 
+  }
+    public static void main(String[] args){
+      printNums(5);
+    }
+  }
+
+
+
+
+
+public class Main
+{
+public static boolean isPalindrome(String s,int left, int right)
+{
+if(left>=right) return true; // base case
+if(s.charAt(left)!=s.charAt(right)) 
+return false;
+return isPalindrome (s, left+1,right-1);
+
+}
+public static void main(String[] args) // Entry
+{
+String s="LIRIL";
+System.out.println(isPalindrome (s, 0, s.length()-1));
+}
+}
